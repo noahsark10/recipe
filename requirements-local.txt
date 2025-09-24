@@ -1,0 +1,9 @@
+# Create this file: requirements-local.txt
+Django==4.2.16
+djangorestframework==3.14.0
+strawberry-graphql-django==0.65.1
+strawberry-graphql[django]
+django-cors-headers==4.3.1
+python-decouple==3.8
+gunicorn==21.2.0
+whitenoise==6.6.0

@@ -1,0 +1,64 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pkl
+*.pdb
+*.so
+
+# ---- Virtualenv ----
+venv/
+ENV/
+env/
+.venv/
+
+# ---- Django ----
+*.log
+*.pot
+*.pyc
+*.sqlite3
+db.sqlite3
+media/
+staticfiles/
+static/
+*.mo
+
+# Django specific local settings
+local_settings.py
+
+# ---- PostgreSQL ----
+*.psql
+*.pgdata
+
+db.sqlite3
+# ---- IDEs & Editors ----
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
+
+# ---- Coverage / Testing ----
+.coverage
+htmlcov/
+.tox/
+.pytest_cache/
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.cache
+junit.xml
+
+# ---- Environments ----
+.env
+.env.*
+*.env
+
+
+**/migrations/
+!**/migrations/__init__.py
