@@ -25,7 +25,11 @@ SECRET_KEY = 'django-insecure-@rv-=!m=)b$@#0xdsz136)r&!qjkv@#l+5ad2&8oub-@04c!la
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = [
+    "localhost",
+    "127.0.0.1",
+    "recipe-cf95.onrender.com"
+]
 
 
 # Application definition
