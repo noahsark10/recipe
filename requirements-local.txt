@@ -1,9 +1,18 @@
-# Create this file: requirements-local.txt
+asgiref==3.9.2
 Django==4.2.16
-djangorestframework==3.14.0
-strawberry-graphql-django==0.65.1
-strawberry-graphql[django]
 django-cors-headers==4.3.1
-python-decouple==3.8
+djangorestframework==3.14.0
+graphql-core==3.2.6
 gunicorn==21.2.0
+lia-web==0.2.3
+packaging==25.0
+psycopg2-binary==2.9.10
+python-dateutil==2.9.0.post0
+python-decouple==3.8
+pytz==2025.2
+six==1.17.0
+sqlparse==0.5.3
+strawberry-graphql==0.282.0
+strawberry-graphql-django==0.65.1
+typing_extensions==4.15.0
 whitenoise==6.6.0
